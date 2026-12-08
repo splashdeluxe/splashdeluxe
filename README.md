@@ -29,6 +29,9 @@ A job search system that runs with Muse on the free plan. It sources roles from 
 **[open-ats-jobs](https://github.com/splashdeluxe/open-ats-jobs)**
 Scrapes job listings straight from company career sites across 10 ATS platforms, normalised into one schema. Free expired-job detection.
 
+**[surf-forecast-telegram-bot](https://github.com/splashdeluxe/surf-forecast-telegram-bot)**
+A surf forecast that arrives like a postcard: two animated cards in Telegram every morning and evening, with the swell, the wind, the tide curve and one plain call. Built at one spot in Bali, written so any spot can use it.
+
 **[Risk Radar](https://github.com/splashdeluxe/risk-radar)**
 AI-assisted delivery-risk dashboard for Scrum and SAFe teams. Scores risks by probability and impact, routes low-confidence AI flags to a human review queue.
 
