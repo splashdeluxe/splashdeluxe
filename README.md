@@ -35,6 +35,9 @@ A surf forecast that arrives like a postcard: two animated cards in Telegram eve
 **[Risk Radar](https://github.com/splashdeluxe/risk-radar)**
 AI-assisted delivery-risk dashboard for Scrum and SAFe teams. Scores risks by probability and impact, routes low-confidence AI flags to a human review queue.
 
+**[pull-shark-lab](https://github.com/splashdeluxe/pull-shark-lab)**
+My working lab: small tools, templates and notes from the day-to-day work, iterated in the open. Everything lands through a pull request, one coherent change at a time.
+
 ## Currently
 
 - Padelscoring: a free padel scorekeeper for iPhone and Apple Watch, phone-only for now while Apple sorts a device bug
